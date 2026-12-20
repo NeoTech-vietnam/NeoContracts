@@ -15,6 +15,11 @@ typedef struct {
     Neo_StatusType (*release)(Neo_BufferTokenType token);
     void (*stream_opened)(void);
     void (*stream_frame)(const Neo_FrameType *frame, boolean sent, uint32 send_us);
+    /* Home network setup. The status text never contains the passphrase; the passphrase
+     * given to join_network is only valid during the call. */
+    Neo_StatusType (*network)(char *text, uint32 capacity, uint32 *length);
+    Neo_StatusType (*join_network)(const char *ssid, const char *password);
+    Neo_StatusType (*forget_network)(void);
 } Neo_HttpPortsType;
 
 #endif
