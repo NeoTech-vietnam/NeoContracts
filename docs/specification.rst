@@ -31,7 +31,7 @@ Specification of NeoContracts
      - Initial specification of the manifest-selected implementation.
    * - 2026-12-20
      - 1.1
-     - External network contract (``NEOCAM-SWS-NeoContracts-003``): ``Neo_NetworkTypes.h`` and the ports ``network``, ``join_network`` and ``forget_network`` in ``Neo_HttpPortsType``. Allocated from ``SRS_NeoCam_00005`` and ``-00007`` in ``NEOCAM-SRS-ExternalNetwork``. Each new type, setting and port carries a ``TRACE[...]`` comment with its requirement IDs.
+     - External network contract (``NEOCAM-SWS-NeoContracts-003``): ``Neo_NetworkTypes.h`` and the ports ``network``, ``join_network`` and ``forget_network`` in ``Neo_HttpPortsType``. Allocated from ``SRS_NeoCam_00003``, ``-00005``, ``-00006`` and ``-00007`` in ``NEOCAM-SRS-ExternalNetwork``. Each new type, setting and port carries a ``TRACE[...]`` comment with its requirement IDs.
 
 .. contents:: Contents
    :local:
@@ -111,7 +111,7 @@ Added in revision 1.1: ``Neo_NetworkTypes.h``.
      - ``GConf/CameraProfiles/Neo_Profiles.c`` and ``test/test_application.c``.
 
    * - ``NEOCAM-SWS-NeoContracts-003``
-     - Describe the external network link without the passphrase, and give the HTTP transport typed ports for status, join and forget. Allocated from ``SRS_NeoCam_00005``, ``-00007``.
+     - Describe the external network link without the passphrase, and give the HTTP transport typed ports for status, join and forget. Allocated from ``SRS_NeoCam_00003``, ``-00005``, ``-00006``, ``-00007``.
      - :ref:`External network contract <sws-neocontracts-network>`
      - ``Neo_NetworkTypes.h``, ``Neo_HttpTypes.h`` and the host cases ``TC_HttpSrv_NET_001`` to ``-009`` and ``TC_NeoCam_NET_001`` to ``-010``.
 

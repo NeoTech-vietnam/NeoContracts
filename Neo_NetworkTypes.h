@@ -10,7 +10,7 @@
 #define NEO_NETWORK_SSID_MAX_LENGTH 32U
 #define NEO_NETWORK_PASSWORD_MAX_LENGTH 63U
 
-/** @brief   TRACE[NEOCAM-SWS-NeoContracts-003], TRACE[SRS_NeoCam_00005], TRACE[SRS_NeoCam_00002]
+/** @brief   TRACE[NEOCAM-SWS-NeoContracts-003], TRACE[SRS_NeoCam_00005]
  *  @details Link to an external network. The camera's own access point is not part of
  *           this state: it stays available in every value.
  */
